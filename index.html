@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080707">
+<meta name="description" content="Ankur Mishra, BCA student at BIT Mesra, Noida Campus. Explore my FastAPI task manager and test its validation rules.">
+<title>Ankur Mishra — Backend Developer</title>
+<link rel="icon" href="am.svg">
+<link rel="preload" as="font" href="oswald.woff" crossorigin>
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body>
+<header><nav aria-label="Main">
+<a class="logo" aria-label="Ankur Mishra home" href="#home"><img src="am.svg" alt="" width="34" height="34"></a>
+<a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#about">About</a>
+<a href="https://github.com/ankurmishra2100-web" target="_blank" rel="noopener">GitHub</a>
+</nav></header>
+<main>
+<section id="home" aria-label="Introduction">
+<div class="stage">
+<svg class="poster" aria-hidden="true" viewBox="0 0 1200 270" preserveAspectRatio="none">
+<defs><linearGradient id="fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5037"/><stop offset=".28" stop-color="#df2e1c"/><stop offset=".96" stop-color="#130505"/></linearGradient></defs>
+<text x="-6" y="258" textLength="1212" lengthAdjust="spacingAndGlyphs" fill="url(#fire)">PORTFOLIO</text>
+</svg>
+<div class="photo"><img src="ankur.png" alt="A stylized portrait of Ankur Mishra" fetchpriority="high"></div>
+<div class="intro">
+<p class="hi">Hello, I’m</p><h1>Ankur<br>Mishra<span>.</span></h1>
+<p class="job">Backend developer</p>
+<p class="short">I build REST APIs with Python and FastAPI. I’m studying computer applications at BIT Mesra, Noida Campus.</p>
+<a class="action" href="#work"><svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg>View work</a>
+</div>
+<div class="labels" aria-hidden="true"><span>Python</span><span>FastAPI</span><span>Git</span><span>Pydantic</span><span>Swagger UI</span><span>C</span></div>
+<dl class="stats"><div><dt>API project</dt><dd>01</dd></div><div><dt>Languages</dt><dd>02</dd></div><div><dt>Validation<br>checks</dt><dd>04</dd></div></dl>
+<div class="base">
+<span class="location">Noida, India <time id="clock"></time></span>
+<button id="motion" aria-pressed="true" aria-label="Animate skill cursors"><svg viewBox="0 0 22 22" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 5 6 14 2-6 6-2zM3 2l1 1m6-3-1 3M1 9l3-1"/></svg>Skill cursors <b>On</b></button>
+<span class="open">Open to internships</span>
+</div></div>
+</section>
+<section id="work" class="panel">
+<div class="explain"><p class="kicker">Featured work</p>
+<h2>Task<br>Management<br><span>API.</span></h2>
+<p>I built a backend to create, update and delete tasks, set priorities and track progress. Pydantic checks each request before the task reaches the list.</p>
+<p>For one small test, I tried titles right on either side of the allowed range. All four checks passed in the Python demo.</p>
+<a class="action" href="https://github.com/ankurmishra2100-web/ankurmishra2100-web/blob/main/task_validation.py" target="_blank" rel="noopener"><span aria-hidden="true">&lt;/&gt;</span>View Python code</a>
+</div>
+<div class="demo">
+<div class="endpoint"><span>POST</span> /validate <small>Browser demo</small></div>
+<h3>Try a task title</h3><p>Enter 3 to 100 characters or pick a test case. This preview runs locally in your browser.</p>
+<form id="test">
+<label for="task">Task title</label>
+<div class="field"><input id="task" name="task" value="Fix" autocomplete="off" maxlength="400" spellcheck="false"><button type="submit">Check</button></div>
+<div id="samples"><button type="button" data-n="2">2 chars</button><button type="button" data-n="3">3 chars</button><button type="button" data-n="100">100 chars</button><button type="button" data-n="101">101 chars</button></div>
+<output id="result" aria-live="polite"></output></form>
+</div>
+</section>
+<section id="about" class="panel">
+<div><p class="kicker">About me</p><h2>From C<br>to <span>APIs.</span></h2></div>
+<div class="bio"><h3>Ankur Mishra</h3>
+<p>I’m a BCA student at BIT Mesra, Noida Campus. I started with C and operating systems. Building a task manager in Python brought those lessons together when I noticed what happens on a restart.</p>
+<p>My tasks live in a Python list. Stop the server and they disappear. Next, I want to store them in PostgreSQL, restart the service and check that each task still has the right ID.</p>
+<p>That’s what draws me to DevOps. I want to automate those checks with GitHub Actions and learn to deploy the API on Linux.</p>
+<p class="availability">I’m looking for a backend development or DevOps internship.</p>
+<a class="action" href="https://github.com/ankurmishra2100-web" target="_blank" rel="noopener">Visit my GitHub</a></div>
+</section>
+</main>
+<footer><span>© Ankur Mishra</span><a href="#home">Back to top</a></footer>
+</body></html>
